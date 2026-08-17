@@ -1,3 +1,5 @@
+
+
 # 按分类记录与数据库相关的资料，如下图
 
 !['常用数据库分类明细概览'](http://blog.lightyarn.com/wp-content/uploads/2018/06/WechatIMG5.jpeg)
@@ -8,7 +10,7 @@
 
 ## SQL 关系型数据库
 
-### Oracle
+  ### Oracle
 
 ### MySQL
 
@@ -72,7 +74,7 @@
 
 ### Splunk
 
-### Solor
+### Solr
 
 ### Sphinx
 
@@ -82,4 +84,4 @@
 
 ## 事件型
 
-### Event Store 
+### Event Store
